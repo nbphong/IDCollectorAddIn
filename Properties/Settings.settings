@@ -1,0 +1,9 @@
+﻿<?xml version='1.0' encoding='utf-8'?>
+<SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="IDCollectorAddIn.Properties" GeneratedClassName="Settings">
+  <Profiles />
+  <Settings>
+    <Setting Name="pageHeader" Type="System.String" Scope="User">
+      <Value Profile="(Default)">SỞ GD&amp;ĐT KHÁNH HÒA;TRƯỜNG THPT CHUYÊN LÊ QUÝ ĐÔN ĐÔNG HẢI;ĐỀ KIỂM TRA HỌC KÌ I;2025-2026;Toán</Value>
+    </Setting>
+  </Settings>
+</SettingsFile>

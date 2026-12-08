@@ -1,0 +1,324 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="VscodeIconsFileTypePddlHappenings" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\VscodeIconsFileTypePddlHappenings.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="FluentColorEdit16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\FluentColorEdit16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="FluentColorDrafts16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\FluentColorDrafts16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="FlatColorIconsLeftDown2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\FlatColorIconsLeftDown2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="ID_pattern" xml:space="preserve">
+    <value>^(?:\[(?:(?&lt;TN&gt;\d\.\d{1,2}\.\d\.\d\.[1-4])|(?&lt;DS&gt;#[DĐ]S)|(?&lt;TLN&gt;#TLN \d\.\d{1,2}\.\d\.\d\.[1-4])|(?&lt;TL&gt;#TL \d\.\d{1,2}\.\d\.\d\.[1-4]))\]|(?&lt;CAU&gt;\s*câu\s*\d+\s*[:.)]))$</value>
+    <comment>pattern cho các dạng câu trắc nghiệm. Để check ID có khớp không, ta dùng:
+Regex.IsMatch(userInput, Resources.ID_pattern, RegexOptions.IgnoreCase);</comment>
+  </data>
+  <data name="FluentColorApprovalsApp16" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\FluentColorApprovalsApp16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="MingcuteAddCircleFill" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\MingcuteAddCircleFill.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="FlatColorIconsTodoList" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\FlatColorIconsTodoList.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="n_SubID" xml:space="preserve">
+    <value>4</value>
+    <comment>Số SubID</comment>
+  </data>
+  <data name="Delete22" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Delete22.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="FlatColorIconsSearch" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\FlatColorIconsSearch.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="pattern_Cau" xml:space="preserve">
+    <value>^CÂU\s{1,3}\d+[:.)]</value>
+    <comment>khi bạn đặt các ký tự vào bên trong cặp ngoặc vuông [] (Character Class), hầu hết các ký tự đặc biệt sẽ mất đi "quyền năng" của chúng và được hiểu là ký tự thuần túy:
+
+Dấu . bên trong [.] được hiểu là dấu chấm, không cần \..
+
+Dấu ) bên trong [)] được hiểu là dấu đóng ngoặc, không cần \).</comment>
+  </data>
+  <data name="FlatColorIconsRightUp2" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\FlatColorIconsRightUp2.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="save_22" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\save_22.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="toan_NL" xml:space="preserve">
+    <value>TD1. Thực hiện được các thao tác tư duy như: So sánh, phân tích,tổng hợp, đặc biệt hoá, khái quát hoá, tương tự, quy nạp, diễn dịch
+TD2. Chỉ ra được chứng cứ, lí lẽ và biết lập luận hợp lí trước khi kết luận
+TD3. Giải thích hoặc điều chỉnh được cách thức giải quyết vấn đề về phương diện toán học
+GQ1. Nhận biết, phát hiện được vấn đề cần giải quyết bằng toán học
+GQ2. Lựa chọn, đề xuất được cách thức, giải pháp giải quyết vấn đề
+GQ3. Sử dụng được các kiến thức, kĩ năng toán học tương thích (bao gồm các công cụ và thuật toán) để giải quyết vấn đề đặt ra
+GQ4. Đánh giá được giải pháp đề ra và khái quát hoá được cho vấn đề tương tự
+MH1. Xác định được mô hình toán học (gồm công thức, phương trình, bảng biểu, đồ thị . . . ) cho tình huống xuất hiện trong bài toán thực tiễn
+MH2. Giải quyết được những vấn đề toán học trong mô hình được thiết lập
+MH3. Thể hiện và đánh giá được lời giải trong ngữ cảnh thực tế và cải tiến được mô hình nếu cách giải quyết không phù hợp
+GT1. Nghe hiểu, đọc hiểu và ghi chép được các thông tin toán học cần thiết được trình bày dưới dạng văn bản toán học hay do người khác nói hoặc viết ra
+GT2. Trình bày, diễn đạt (nói hoặc viết) được các nội dung, ý tưởng, giải pháp toán học trong sự tương tác với người khác (với yêu cầu thích hợp về sự đầy đủ,chính xác)
+GT3. Sử dụng được hiệu quả ngôn ngữ toán học (chữ số, chữ cái, kí hiệu, biểu đồ, đồ thị, các liên kết logic, . . .) kết hợp với ngôn ngữ thông thường hoặc động tác hình thể khi trình bày, giải thích và đánh giá các ý tưởng án học trong sự tương tác (thảo luận, tranh luận) với người khác
+GT4. Thể hiện được sự tự tin khi trình bày, diễn đạt, nêu câu hỏi, thảo luận, tranh luận các nội dung, ý tưởng liên quan đến toán học
+CC1. Nhận biết được tên gọi, tác dụng, quy cách sử dụng, cách thức bảo quản các đồ dùng, phương tiện trực quan thông thường, phương tiện khoa học công nghệ (đặc biệt là phương tiện sử dụng công nghệ thông tin), phục vụ cho việc học Toán
+CC2. Sử dụng được các công cụ, phương tiện học toán, đặc biệt là phương tiện khoa học công nghệ để tìm tòi, khám phá và giải quyết vấn đề toán học (phù hợp với đặc điểm nhận thức lứa tuổi)
+CC3. Nhận biết được các ưu điểm, hạn chế của những công cụ, phương tiện hỗ trợ để có cách sử dụng hợp lí</value>
+    <comment>Danh mục các năng lực môn Toán</comment>
+  </data>
+  <data name="Sort24" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Sort24.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="FlatColorIconsClearFilters" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\FlatColorIconsClearFilters.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="FlatColorIconsKey" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\FlatColorIconsKey.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="toanCBD" xml:space="preserve">
+    <value>**10
+#I-MỆNH ĐỀ TOÁN HỌC
+Mệnh đề toán học:Nhận biết mệnh đề, mệnh đề chứa biến;Xét tính đúng-sai của mệnh đề;Phủ định của một mệnh đề;Mệnh đề kéo theo, mệnh đề đảo, hai mệnh đề tương đương;Mệnh đề với kí hiệu với mọi, tồn tại
+Tập hợp. Các phép toán trên tập hợp:Tập hợp và phần tử của tập hợp;Tập hợp con - Hai tập hợp bằng nhau;Các phép toán tập hợp;Toán thực tế ứng dụng của tập hợp
+#II-BPT VÀ HỆ BPT BẬC NHẤT HAI ẨN
+BPT bậc nhất hai ẩn:BPT bậc nhất hai ẩn
+Hệ BPT bậc nhất hai ẩn:Hệ BPT bậc nhất hai ẩn;Các bài toán ứng dụng thực tế
+#III-HỆ THỨC LƯỢNG TRONG TAM GIÁC
+Giá trị lượng giác 1 góc:Xét dấu giá trị lượng giác;Tính giá trị lượng giác của một góc;GTLG các góc có liên quan đặc biệt;Rút gọn biểu thức lượng giác;Chứng minh đẳng thức lượng giác;Tính toán các đại lượng trong tam giác
+Hệ thức lượng trong tam giác:Tính các yếu tố trong tam giác;Chứng minh các hệ thức;Nhận dạng tam giác;Các bài toán ứng dụng thực tế
+#IV-VECTƠ
+Các khái niệm mở đầu:Xác định một vectơ;Phương,hướng của hai vectơ;Hai véc-tơ bằng nhau
+Tổng và hiệu của hai vectơ:Tổng,hiệu hai véc-tơ;Chứng minh đẳng thức vectơ;Xác định điểm thỏa đẳng thức vectơ;Tính độ dài của vectơ tổng, hiệu
+Tích của vectơ với một số:Xác định vectơ nhân số k;Chứng minh các đẳng thức vectơ;Xác định điểm thỏa đẳng thức vectơ;Phân tích vectơ;Chứng minh ba điểm thẳng hàng;CM hai ĐT song song, hai điểm trùng nhau;Tập hợp điểm;Cực trị
+Vectơ trong mặt phẳng tọa độ:Tìm tọa độ của vectơ;Phân tích một vectơ;Các phép toán trên tọa độ điểm, vectơ;Tìm điểm thỏa 1 đẳng thức vectơ
+Tích vô hướng của hai vectơ:Góc giữa hai vectơ;Tính tích vô hướng hai vectơ;CM đẳng thức tích vô hướng hoặc độ dài;Điều kiện vuông góc
+#V-CÁC SỐ ĐẶC TRƯNG CỦA MẪU SL KHÔNG GHÉP NHÓM
+Số gần đúng và sai số: Sai số tuyệt đối,tương đối;Tính độ chính xác của kết quả;Làm tròn số gần đúng
+Các số đặc trưng của mẫu số liệu:Trung bình. Trung vị. Mốt. Số trung vị;Phương sai và độ lệch chuẩn
+#VI-HÀM SỐ, ĐỒ THỊ VÀ ỨNG DỤNG
+Hàm số:Tính giá trị của hàm số;Tìm tập xác định của hàm số;Tính đồng biến, nghịch biến của hàm số
+Hàm số bậc hai:Bảng biến thiên, tính đơn điệu, GTLN-GTNN;Xác định hàm số bậc hai;Đồ thị(đỉnh, trục đối xứng...);Bài toán tương giao;Toán thực tế ứng dụng hàm số bậc hai
+Dấu của tam thức bậc hai:Nhận dạng và xét dấu tam thức;BPT bậc hai và bài toán liên quan;Bất phương trình tích, thương;Hệ bất phương trình bậc hai
+Phương trình quy về PT bậc hai:Phương trình chứa căn;Phương trình chứa căn có tham số
+#VII-PHƯƠNG PHÁP TỌA ĐỘ TRONG MP
+Phương trình đường thẳng:Xác định các yếu tố của đường thẳng;Viết phương trình đường thẳng;Tìm điểm thuộc đường thẳng thỏa điều kiện
+Đường thẳng trong mp tọa độ:Vị trí tương đối giữa hai đường thẳng; Góc giữa hai đường thẳng;Khoảng cách 1 điểm đến đường thẳng;Tìm điểm thỏa giả thiết góc(khoảng cách);Bài toán thực tế
+Đường tròn trong mp tọa độ::Xác định tâm, bán kính,điều kiện của đường tròn;Viết phương trình đường tròn;Tiếp tuyến của đường tròn;Vị trí tương đối giữa đ.tròn và đ.thẳng;Vị trí tương đối giữa 2 đ.tròn;Bài toán thực tế
+Ba đường conic:Xác định các yếu tố của conic;Viết phương trình chính tắc của conic;Tìm điểm trên conic;Bài toán thực tế
+#VIII-ĐẠI SỐ TỔ HỢP
+Quy tắc đếm:Bài toán sử dụng quy tắc cộng (hoặc nhân);Bài toán sử dụng sơ đồ cây
+Hoán vị. Chỉnh hợp. Tổ hợp:Câu hỏi lý thuyết;Bài toán chỉ sử dụng P,C hoặc A;Bài toán kết hợp P,C,A;Bài toán liên quan đến hình học;Hoán vị bàn tròn;Phương trình,bất phương trình,hệ thức chứa P,C,A
+Nhị thức Newton:Khai triển nhị thức Newton;Tìm hệ số, số hạng trong khai triển;Chứng minh, tính giá trị của biểu thức đại số tổ hợp
+#IX-TÍNH XÁC SUẤT THEO ĐỊNH NGHĨA CỔ ĐIỂN
+Biến cố và định nghĩa cổ điển của xác suất:Mô tả không gian mẫu, biến cố;Tính xác suất bằng định nghĩa;Xác suất với dạng bài tạo số;Xác suất với dạng bài chia nhóm
+**11
+#I-HÀM SỐ L.GIÁC VÀ PT L.GIÁC
+Giá trị lượng giác của góc lượng giác:Độ và radian. Độ dài cung tròn;Biểu diễn cung lên đg tròn l.giác;Tính GTLG của một cung;GTLG các cung liên quan đặc biệt;Rút gọn biểu thức. CM đẳng thức;Các bài toán thực tế
+Công thức lựong giác:Áp dụng công thức cộng,nhân đôi;Áp dụng công thức biến đổi;Kết hợp các công thức lượng giác;Các bài toán thực tế
+Hàm số lượng giác:Tìm tập xác định;Xét tính đơn điệu;Bảng biến thiên và đồ thị;Xét tính chẵn, lẻ, tuần hoàn;Tìm tập giá trị và min-max
+Phương trình lượng giác cơ bản:Phương trình lượng giác cơ bản;Phương trình theo một HSLG;Phương trình a.sinx+b.cosx=c;Phương trình lượng giác khác;Bài toán thực tế
+#II-DÃY SỐ. CẤP SỐ
+Dãy số: Tìm số hạng trong dãy số;Dãy số tăng, dãy số giảm;Dãy số bị chặn
+Cấp số cộng: Nhận biết cấp số cộng;Tìm phần tử trong cấp số cộng;Tìm điều kiện để dãy số là CSC;Tính tổng các phần tử của CSC;Các bài toán thực tế
+Cấp số nhân: Nhận biết cấp số nhân;Tìm phần tử trong cấp số nhân;Tìm điều kiện để dãy số là CSN;Tính tổng các phần tử của CSN;Kết hợp CSC và CSN;Các bài toán thực tế
+#III-CÁC SỐ ĐẶC TRƯNG CỦA MẪU SỐ LIỆU GHÉP NHÓM
+Các số đặc trưng đo xu thế trung tâm:Trung bình. Trung vị. Mốt. Số trung vị
+#IV-QUAN HỆ SONG SONG TRONG KHÔNG GIAN
+ĐT và MP trong không gian:Câu hỏi lý thuyết;Tìm giao tuyến hai mặt phẳng;Tìm giao điểm của đường thẳng và mặt phẳng;Ba điểm thẳng hàng-Đường thẳng đồng quy
+Hai ĐT song song:Câu hỏi lý thuyết;Chứng minh hai đường thẳng song song;Giao điểm của đường thẳng và mặt phẳng;Tìm giao tuyến bằng cách kẻ song song;Ba điểm thẳng hàng; đường thẳng đồng quy
+ĐT và mặt phẳng song song:Câu hỏi lý thuyết;CM đường thẳng song song mặt phẳng;Tìm giao tuyến của hai mặt phẳng;Bài toán tìm giao điểm
+Hai mặt phẳng song song:Câu hỏi lý thuyết;CM hai mặt phẳng song song;Tìm giao tuyến của hai mặt phẳng;Bài toán tìm giao điểm;Các bài toán tổng hợp
+Phép chiếu song song:Câu hỏi lý thuyết;Vẽ hình biểu diễn
+CHƯƠNG V-GIỚI HẠN. HÀM SỐ LIÊN TỤC
+Giới hạn của dãy số:Dãy phân thức, dãy chứa mũ n;Dùng lượng liên hợp;Cấp số nhân lùi vô hạn;Các bài toán thực tế
+Giới hạn của hàm số:Thay số trực tiếp;Dạng 0/0, 0 nhân vô cùng;Dạng vô cùng / vô cùng;Giới hạn một bên;Các bài toán thực tế
+Hàm số liên tục:Xét tính liên tục bằng ĐN hoặc đồ thị;Hàm số liên tục tại một điểm;Hàm số liên tục trên khoảng, đoạn;Các bài toán thực tế
+#VI-HÀM SỐ MŨ VÀ HÀM SỐ LÔGARIT
+Lũy thừa với số mũ thực:Tính,rút gọn biểu thức chứa lũy thừa;So sánh các lũy thừa;Điều kiện của hàm lũy thừa
+Lôgarit:Tính,rút gọn biểu thức chứa lôgarit;Biểu diễn biểu thức chứa lôgarit;So sánh các biểu thức lô-ga-rít
+Hàm số mũ và hàm số lôgarit:TXĐ của hàm mũ, hàm lôgarit;Đạo hàm hàm mũ, hàm lô-ga-rít;Sự biến thiên, đồ thị của hàm mũ, lôgarit;Bài toán thực tế
+PT,BPT mũ và lôgarit:Phương trình cơ bản;Phương pháp đưa về cùng cơ số;Bài toán thực tế
+#VII-QUAN HỆ VUÔNG GÓC TRONG KHÔNG GIAN
+Hai đường thẳng vuông góc:Câu hỏi lý thuyết;Tìm góc giữa hai đường thẳng bằng định nghĩa
+ĐT vuông góc với mặt phẳng:Câu hỏi lý thuyết;CM đường thẳng vuông góc với mặt phẳng;
+Phép chiếu. Góc giữa ĐT và MP:Câu hỏi lý thuyết;Tìm hình chiếu lên mặt phẳng;Tính góc giữa đt và mp;Dựng mp vuông góc với đt
+Hai mặt phẳng vuông góc:Câu hỏi lý thuyết;CM hai mặt phẳng vuông góc;Tính góc giữa hai mp,góc nhị diện;Dựng mp vuông góc với mp cho trước
+Khoảng cách:Câu hỏi lý thuyết;Khoảng cách từ điểm đến mặt phẳng;Khoảng cách từ đường thẳng đến mp;Khoảng cách giữa hai đường thẳng chéo nhau
+Thể tích:Câu hỏi lý thuyết;Thể tích khối chóp, chóp cụt;Thể tích khối lăng trụ và khối hộp;Bài toán thực tế
+#VIII-CÁC QUY TẮC TÍNH XÁC SUẤT:
+Biến cố hợp, biến cố giao:Mô tả không gian mẫu;Xác định biến cố hợp, biến cố giao, biến cố độc lập
+Các quy tắc tính xác suất:Câu hỏi lý thuyết;Tính xác suất bằng công thức cộng;Tính xác suất bằng công thức nhân;Kết hợp hai quy tắc xác suất;Sơ đồ cây-Bài toán thực tế
+#IX-ĐẠO HÀM
+Định nghĩa và ý nghĩa của đạo hàm:Tính đạo hàm bằng định nghĩa;Ý nghĩa hình học của đạo hàm
+Các quy tắc tính đạo hàm:Tính đạo hàm và bài toán liên quan;Tiếp tuyến tại 1 điểm;Tiếp tuyến biết hệ số góc;Tiếp tuyến đi qua một điểm;Bài toán quãng đường, vận tốc, gia tốc
+Đạo hàm cấp hai:Tính đạo hàm các cấp;PT, bất PT chứa đạo hàm;Ứng dụng vào tính tổng khai triển nhị thức
+**12
+#I-ỨNG DỤNG ĐẠO HÀM ĐỂ KHẢO SÁT HÀM SỐ
+Tính đơn điệu,cực trị của hàm số:Câu hỏi lý thuyết;Xét tính đơn điệu, tìm cực trị của hàm số;Xét tính đơn điệu, tìm cực trị dựa vào BBT, đồ thị;Tính đơn điệu, cực trị của hàm vô tỉ, hàm siêu việt;Xét tính đơn điệu, cực trị của 1 hàm chứa tham số 
+GTLN, GTNN của hàm số:Câu hỏi lý thuyết;Tìm GTLN-GTNN dựa vào BBT, đồ thị;GTLN, GTNN trên đoạn [a,b];GTLN, GTNN trên khoảng (a,b);GTLN-GTNN của hàm vô tỉ, hàm siêu việt
+Đường tiệm cận của đồ thị:Tìm đường tiệm cận khi biết BBT, đồ thị;Xác định đường tiệm cận của hàm số
+Khảo sát hàm số:Nhận dạng đồ thị;Phương trình tiếp tuyến;Điểm đặc biệt của đồ thị hàm số;Tìm số giao điểm biết đồ thị hoặc BBT;Tìm giao điểm của hai đồ thị;Biện luận tính chất của giao điểm
+Ứng dụng đạo hàm vào bài toán thực tế:Tìm GTLN-GTNN của một đại lượng;Ứng dụng KSHS vào bài toán Vật lý, Hóa học...;Ứng dụng của khái niệm tiệm cận
+#II-VECTƠ VÀ HỆ TRỤC TỌA ĐỘ TRONG K.GIAN
+Vectơ trong không gian:Chứng minh đẳng thức vectơ;Phân tích vectơ;Góc giữa hai vectơ;Tích vô hướng và ứng dụng;Bài toán thực tế
+Hệ trục tọa độ trong không gian:Câu hỏi lý thuyết;Tìm tọa độ vectơ;Tính tích vô hướng, góc giữa hai vectơ
+Biểu thức tọa độ các phép toán vectơ:Tìm tọa độ điểm;Tính độ dài vectơ, diện tích tam giác...;Tích có hướng và ứng dụng;Các bài toán cực trị
+#III-CÁC SỐ ĐẶC TRƯNG CỦA MẪU GHÉP NHÓM
+Khoảng biến thiên, tứ phân vị:Câu hỏi lý thuyết;Tính khoảng biến thiên, tứ phân vị
+Phương sai và độ lệch chuẩn:Câu hỏi lý thuyết;Tính phương sai,độ lệch chuẩn
+#IV-NGUYÊN HÀM
+Nguyên hàm:Định nghĩa, tính chất của nguyên hàm;Tìm nguyên hàm 1 hàm sơ cấp;Bài toán thực tế
+Tích phân:Định nghĩa, tính chất của tích phân;Tính tích phân 1 hàm sơ cấp;Tích phân hàm ẩn dạng g'(x)=f(x)
+Ứng dụng hình học của tích phân:Tính diện tích hình phẳng;Thể tích hình tròn xoay;Thể tích tính theo mặt cắt S(x);Bài toán thực tế
+#V-PHƯƠNG PHÁP TỌA ĐỘ TRONG KHÔNG GIAN
+Phương trình mặt phẳng:Xác định vectơ pháp tuyến;Các trường hợp riêng của mặt phẳng;Viết phương trình mặt phẳng;Phương trình đoạn chắn và ứng dụng;Tìm điểm liên quan đến mặt phẳng;Khoảng cách 1 điểm đến MP;Vị trí tương đối giữa hai mặt phẳng;Các bài toán cực trị
+Phương trình đường thẳng:Xác định vectơ chỉ phương;Viết phương trình đường thẳng;Tìm điểm liên quan đến đường thẳng;Vị trí tương đối giữa hai đt, giữa đt và mp;Các bài toán cực trị
+Công thức tính góc trong không gian:Tính góc trong không gian;Bài toán thực tế
+Phương trình mặt cầu:Tìm tâm, bán kính, điều kiện của mặt cầu;Viết phương trình mặt cầu;Tiếp tuyến, tiếp diện;Vị trí tương đối giữa mặt cầu với ĐT,MP;Vị trí tương đối giữa 2 mặt cầu;Toán tổng hợp ĐT,MP,mặt cầu;Bài toán thực tế
+Ứng dụng của phương pháp tọa độ:Bài toán hình học không gian;Bài toán đại số
+#VI-XÁC SUẤT CÓ ĐIỀU KIỆN
+Xác suất có điều kiện:Câu hỏi lý thuyết;Tính xác suất có điều kiện
+Công thức xác suất toàn phần, công thức Bayes:Câu hỏi lý thuyết;Tính xác suất toàn phần;Tính xác suất bằng công thức Bayes;Xác suất có điều kiện chứa tham số</value>
+    <comment>Danh mục Chương-Bài-Dạng môn Toán</comment>
+  </data>
+  <data name="Search22" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Search22.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="FlatColorIconsFilledFilter" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\FlatColorIconsFilledFilter.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="remove_22" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\remove_22.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="FlatColorIconsOpenedFolder" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\FlatColorIconsOpenedFolder.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="THPT_Toan" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\THPT_Toan.json;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </data>
+  <data name="Cau_pattern" xml:space="preserve">
+    <value>^[ \t]*câu[ \t]+\d+[ \t]*[:\.\)&gt;]</value>
+  </data>
+</root>

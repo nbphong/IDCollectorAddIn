@@ -1,0 +1,695 @@
+{
+  "MUC_HAY": [
+    { "Key": "1", "Value": "Tương đối hay" },
+    { "Key": "2", "Value": "Khá hay" },
+    { "Key": "3", "Value": "Rất hay" }
+  ],
+  "MUC_NHAN_THUC": [
+    { "Key": "1", "Value": "Biết"},
+    { "Key": "2", "Value": "Hiểu"},
+    { "Key": "3", "Value": "Vận dụng"},
+    { "Key": "4", "Value": "VD cao"},
+    { "Key": "", "Value": ""}
+  ],
+  "PHANLOAI": [
+    { "Key": "0", "Value": "Trắc nghiệm"},
+    { "Key": "1", "Value": "Đúng-Sai"},
+    { "Key": "2", "Value": "Trả lời ngắn"},
+    { "Key": "3", "Value": "Tự luận"},
+    { "Key": "4", "Value": "Chưa phân loại"}
+  ],
+  "NANG_LUC": [
+    {
+      "Key": "TD1",
+      "Value": "TD1. Thực hiện được các thao tác tư duy như: So sánh, phân tích,tổng hợp, đặc biệt hoá, khái quát hoá, tương tự, quy nạp, diễn dịch"
+    },
+    {
+      "Key": "TD2",
+      "Value": "TD2. Chỉ ra được chứng cứ, lí lẽ và biết lập luận hợp lí trước khi kết luận"
+    },
+    {
+      "Key": "TD3",
+      "Value": "TD3. Giải thích hoặc điều chỉnh được cách thức giải quyết vấn đề về phương diện toán học"
+    },
+    {
+      "Key": "GQ1",
+      "Value": "GQ1. Nhận biết, phát hiện được vấn đề cần giải quyết bằng toán học"
+    },
+    {
+      "Key": "GQ2",
+      "Value": "GQ2. Lựa chọn, đề xuất được cách thức, giải pháp giải quyết vấn đề"
+    },
+    {
+      "Key": "GQ3",
+      "Value": "GQ3. Sử dụng được các kiến thức, kĩ năng toán học tương thích (bao gồm các công cụ và thuật toán) để giải quyết vấn đề đặt ra"
+    },
+    {
+      "Key": "GQ4",
+      "Value": "GQ4. Đánh giá được giải pháp đề ra và khái quát hoá được cho vấn đề tương tự"
+    },
+    {
+      "Key": "MH1",
+      "Value": "MH1. Xác định được mô hình toán học (gồm công thức, phương trình, bảng biểu, đồ thị . . . ) cho tình huống xuất hiện trong bài toán thực tiễn"
+    },
+    {
+      "Key": "MH2",
+      "Value": "MH2. Giải quyết được những vấn đề toán học trong mô hình được thiết lập"
+    },
+    {
+      "Key": "MH3",
+      "Value": "MH3. Thể hiện và đánh giá được lời giải trong ngữ cảnh thực tế và cải tiến được mô hình nếu cách giải quyết không phù hợp"
+    },
+    {
+      "Key": "GT1",
+      "Value": "GT1. Nghe hiểu, đọc hiểu và ghi chép được các thông tin toán học cần thiết được trình bày dưới dạng văn bản toán học hay do người khác nói hoặc viết ra"
+    },
+    {
+      "Key": "GT2",
+      "Value": "GT2. Trình bày, diễn đạt (nói hoặc viết) được các nội dung, ý tưởng, giải pháp toán học trong sự tương tác với người khác (với yêu cầu thích hợp về sự đầy đủ,chính xác)"
+    },
+    {
+      "Key": "GT3",
+      "Value": "GT3. Sử dụng được hiệu quả ngôn ngữ toán học (chữ số, chữ cái, kí hiệu, biểu đồ, đồ thị, các liên kết logic, . . .) kết hợp với ngôn ngữ thông thường hoặc động tác hình thể khi trình bày, giải thích và đánh giá các ý tưởng án học trong sự tương tác (thảo luận, tranh luận) với người khác"
+    },
+    {
+      "Key": "GT4",
+      "Value": "GT4. Thể hiện được sự tự tin khi trình bày, diễn đạt, nêu câu hỏi, thảo luận, tranh luận các nội dung, ý tưởng liên quan đến toán học"
+    },
+    {
+      "Key": "CC1",
+      "Value": "CC1. Nhận biết được tên gọi, tác dụng, quy cách sử dụng, cách thức bảo quản các đồ dùng, phương tiện trực quan thông thường, phương tiện khoa học công nghệ (đặc biệt là phương tiện sử dụng công nghệ thông tin), phục vụ cho việc học Toán"
+    },
+    {
+      "Key": "CC2",
+      "Value": "CC2. Sử dụng được các công cụ, phương tiện học toán, đặc biệt là phương tiện khoa học công nghệ để tìm tòi, khám phá và giải quyết vấn đề toán học (phù hợp với đặc điểm nhận thức lứa tuổi)"
+    },
+    {
+      "Key": "CC3",
+      "Value": "CC3. Nhận biết được các ưu điểm, hạn chế của những công cụ, phương tiện hỗ trợ để có cách sử dụng hợp lí"
+    }
+  ],
+  "ROOT": [
+    { "Key": "0", "Value": "10" },
+    { "Key": "1", "Value": "11" },
+    { "Key": "2", "Value": "12" }
+  ],
+  "0": [
+    { "Key": "0.1", "Value": "MỆNH ĐỀ TOÁN HỌC" },
+    { "Key": "0.2", "Value": "BPT VÀ HỆ BPT BẬC NHẤT HAI ẨN" },
+    { "Key": "0.3", "Value": "HỆ THỨC LƯỢNG TRONG TAM GIÁC" },
+    { "Key": "0.4", "Value": "VECTƠ" },
+    { "Key": "0.5", "Value": "CÁC SỐ ĐẶC TRƯNG CỦA MẪU SL KHÔNG GHÉP NHÓM" },
+    { "Key": "0.6", "Value": "HÀM SỐ VÀ ĐỒ THỊ" },
+    { "Key": "0.7", "Value": "PHƯƠNG PHÁP TỌA ĐỘ TRONG MP" },
+    { "Key": "0.8", "Value": "ĐẠI SỐ TỔ HỢP" },
+    { "Key": "0.9", "Value": "TÍNH XÁC SUẤT THEO ĐỊNH NGHĨA CỔ ĐIỂN" }
+  ],
+  "0.1": [
+    { "Key": "0.1.1", "Value": "Mệnh đề toán học" },
+    { "Key": "0.1.2", "Value": "Tập hợp. Các phép toán trên tập hợp" }
+  ],
+  "0.1.1": [
+    { "Key": "0.1.1.1", "Value": "Nhận biết mệnh đề, mệnh đề chứa biến" },
+    { "Key": "0.1.1.2", "Value": "Xét tính đúng-sai của mệnh đề" },
+    { "Key": "0.1.1.3", "Value": "Phủ định của một mệnh đề" },
+    { "Key": "0.1.1.4", "Value": "Mệnh đề kéo theo, mệnh đề đảo, hai mệnh đề tương đương" },
+    { "Key": "0.1.1.5", "Value": "Mệnh đề với kí hiệu với mọi, tồn tại" }
+  ],
+  "0.1.2": [
+    { "Key": "0.1.2.1", "Value": "Tập hợp và phần tử của tập hợp" },
+    { "Key": "0.1.2.2", "Value": "Tập hợp con - Hai tập hợp bằng nhau" },
+    { "Key": "0.1.2.3", "Value": "Các phép toán tập hợp" },
+    { "Key": "0.1.2.4", "Value": "Toán thực tế ứng dụng của tập hợp" }
+  ],
+  "0.2": [
+    { "Key": "0.2.1", "Value": "BPT bậc nhất hai ẩn" },
+    { "Key": "0.2.2", "Value": "Hệ BPT bậc nhất hai ẩn" }
+  ],
+  "0.2.1": [
+    { "Key": "0.2.1.1", "Value": "BPT bậc nhất hai ẩn" }
+  ],
+  "0.2.2": [
+    { "Key": "0.2.2.1", "Value": "Hệ BPT bậc nhất hai ẩn" },
+    { "Key": "0.2.2.2", "Value": "Các bài toán ứng dụng thực tế" }
+  ],
+  "0.3": [
+    { "Key": "0.3.1", "Value": "Giá trị lượng giác 1 góc" },
+    { "Key": "0.3.2", "Value": "Hệ thức lượng trong tam giác" }
+  ],
+  "0.3.1": [
+    { "Key": "0.3.1.1", "Value": "Xét dấu giá trị lượng giác" },
+    { "Key": "0.3.1.2", "Value": "Tính giá trị lượng giác của một góc" },
+    { "Key": "0.3.1.3", "Value": "GTLG các góc có liên quan đặc biệt" },
+    { "Key": "0.3.1.4", "Value": "Rút gọn biểu thức lượng giác" },
+    { "Key": "0.3.1.5", "Value": "Chứng minh đẳng thức lượng giác" },
+    { "Key": "0.3.1.6", "Value": "Tính toán các đại lượng trong tam giác" }
+  ],
+  "0.3.2": [
+    { "Key": "0.3.2.1", "Value": "Tính các yếu tố trong tam giác" },
+    { "Key": "0.3.2.2", "Value": "Chứng minh các hệ thức" },
+    { "Key": "0.3.2.3", "Value": "Nhận dạng tam giác" },
+    { "Key": "0.3.2.4", "Value": "Các bài toán ứng dụng thực tế" }
+  ],
+  "0.4": [
+    { "Key": "0.4.1", "Value": "Các khái niệm mở đầu" },
+    { "Key": "0.4.2", "Value": "Tổng và hiệu của hai vectơ" },
+    { "Key": "0.4.3", "Value": "Tích của véc-tơ với một số" },
+    { "Key": "0.4.4", "Value": "Vectơ trong mặt phẳng tọa độ" },
+    { "Key": "0.4.5", "Value": "Tích vô hướng của hai véctơ" }
+  ],
+  "0.4.1": [
+    { "Key": "0.4.1.1", "Value": "Xác định một vectơ" },
+    { "Key": "0.4.1.2", "Value": "Phương,hướng của hai vectơ" },
+    { "Key": "0.4.1.3", "Value": "Hai véc-tơ bằng nhau" }
+  ],
+  "0.4.2": [
+    { "Key": "0.4.2.1", "Value": "Tổng,hiệu hai véc-tơ" },
+    { "Key": "0.4.2.2", "Value": "Chứng minh đẳng thức véctơ" },
+    { "Key": "0.4.2.3", "Value": "Xác định điểm thỏa đẳng thức véctơ" },
+    { "Key": "0.4.2.4", "Value": "Tính độ dài của véctơ tổng, hiệu" }
+  ],
+  "0.4.3": [
+    { "Key": "0.4.3.1", "Value": "Xác định véctơ nhân số k" },
+    { "Key": "0.4.3.2", "Value": "Chứng minh các đẳng thức véctơ" },
+    { "Key": "0.4.3.3", "Value": "Xác định điểm thỏa đẳng thức véctơ" },
+    { "Key": "0.4.3.4", "Value": "Phân tích véctơ" },
+    { "Key": "0.4.3.5", "Value": "Chứng minh ba điểm thẳng hàng" },
+    { "Key": "0.4.3.6", "Value": "CM hai ĐT song song, hai điểm trùng nhau" },
+    { "Key": "0.4.3.7", "Value": "Tập hợp điểm" },
+    { "Key": "0.4.3.8", "Value": "Cực trị" }
+  ],
+  "0.4.4": [
+    { "Key": "0.4.4.1", "Value": "Tìm tọa độ của véctơ" },
+    { "Key": "0.4.4.2", "Value": "Phân tích một véctơ" },
+    { "Key": "0.4.4.3", "Value": "Các phép toán trên tọa độ điểm, vectơ" },
+    { "Key": "0.4.4.4", "Value": "Tìm điểm thỏa 1 đẳng thức vectơ" }
+  ],
+  "0.4.5": [
+    { "Key": "0.4.5.1", "Value": "Góc giữa hai vectơ" },
+    { "Key": "0.4.5.2", "Value": "Tính tích vô hướng hai véctơ" },
+    { "Key": "0.4.5.3", "Value": "CM đẳng thức tích vô hướng hoặc độ dài" },
+    { "Key": "0.4.5.4", "Value": "Điều kiện vuông góc" }
+  ],
+  "0.5": [
+    { "Key": "0.5.1", "Value": "Số gần đúng. Sai số" },
+    { "Key": "0.5.2", "Value": "Các số đặc trưng của mẫu số liệu" }
+  ],
+  "0.5.1": [
+    { "Key": "0.5.1.1", "Value": "Sai số tuyệt đối,tương đối" },
+    { "Key": "0.5.1.2", "Value": "Tính độ chính xác của kết quả" },
+    { "Key": "0.5.1.3", "Value": "Làm tròn số gần đúng" }
+  ],
+  "0.5.2": [
+    { "Key": "0.5.2.1", "Value": "Trung bình. Trung vị. Mốt. Số trung vị" },
+    { "Key": "0.5.2.2", "Value": "Phương sai và độ lệch chuẩn" }
+  ],
+  "0.6": [
+    { "Key": "0.6.1", "Value": "Hàm số" },
+    { "Key": "0.6.2", "Value": "Hàm số bậc hai. Đồ thị và ứng dụng" },
+    { "Key": "0.6.3", "Value": "Dấu của tam thức bậc hai" },
+    { "Key": "0.6.4", "Value": "Bất phương trình bậc hai" },
+    { "Key": "0.6.5", "Value": "PT quy về PT bậc hai" }
+  ],
+  "0.6.1": [
+    { "Key": "0.6.1.1", "Value": "Tính giá trị của hàm số" },
+    { "Key": "0.6.1.2", "Value": "Tìm tập xác định của hàm số" },
+    { "Key": "0.6.1.3", "Value": "Tính đồng biến, nghịch biến của hàm số" }
+  ],
+  "0.6.2": [
+    { "Key": "0.6.2.1", "Value": "Bảng biến thiên, tính đơn điệu, GTLN-GTNN" },
+    { "Key": "0.6.2.2", "Value": "Xác định hàm số bậc hai" },
+    { "Key": "0.6.2.3", "Value": "Đồ thị(đỉnh, trục đối xứng...)" },
+    { "Key": "0.6.2.4", "Value": "Bài toán tương giao" },
+    { "Key": "0.6.2.5", "Value": "Toán thực tế ứng dụng hàm số bậc hai" }
+  ],
+  "0.6.3": [
+    { "Key": "0.6.3.1", "Value": "Nhận dạng và xét dấu tam thức" }
+  ],
+  "0.6.4": [
+    { "Key": "0.6.4.1", "Value": "BPT bậc hai và bài toán liên quan" },
+    { "Key": "0.6.4.2", "Value": "Bất phương trình tích, thương" },
+    { "Key": "0.6.4.3", "Value": "Hệ bất phương trình bậc hai" }
+  ],
+  "0.6.5": [
+    { "Key": "0.6.5.1", "Value": "Phương trình chứa căn" },
+    { "Key": "0.6.5.2", "Value": "Phương trình chứa căn có tham số" }
+  ],
+  "0.7": [
+    { "Key": "0.7.1", "Value": "Phương trình đường thẳng" },
+    { "Key": "0.7.2", "Value": "Đường thẳng trong mp tọa độ" },
+    { "Key": "0.7.3", "Value": "Đường tròn trong mp tọa độ" },
+    { "Key": "0.7.4", "Value": "Ba đường conic" }
+  ],
+  "0.7.1": [
+    { "Key": "0.7.1.1", "Value": "Xác định các yếu tố của đường thẳng" },
+    { "Key": "0.7.1.2", "Value": "Viết phương trình đường thẳng" },
+    { "Key": "0.7.1.3", "Value": "Tìm điểm thuộc đường thẳng thỏa điều kiện" }
+  ],
+  "0.7.2": [
+    { "Key": "0.7.2.1", "Value": "Vị trí tương đối giữa hai đường thẳng" },
+    { "Key": "0.7.2.2", "Value": "Góc giữa hai đường thẳng" },
+    { "Key": "0.7.2.3", "Value": "Khoảng cách 1 điểm đến đường thẳng" },
+    { "Key": "0.7.2.4", "Value": "Tìm điểm thỏa giả thiết góc(khoảng cách)" },
+    { "Key": "0.7.2.5", "Value": "Bài toán thực tế" }
+  ],
+  "0.7.3": [
+    { "Key": "0.7.3.1", "Value": "Xác định tâm, bán kính,điều kiện của đường tròn" },
+    { "Key": "0.7.3.2", "Value": "Viết phương trình đường tròn" },
+    { "Key": "0.7.3.3", "Value": "Tiếp tuyến của đường tròn" },
+    { "Key": "0.7.3.4", "Value": "Vị trí tương đối giữa đ.tròn và đ.thẳng" },
+    { "Key": "0.7.3.5", "Value": "Vị trí tương đối giữa 2 đ.tròn" },
+    { "Key": "0.7.3.6", "Value": "Bài toán thực tế" }
+  ],
+  "0.7.4": [
+    { "Key": "0.7.4.1", "Value": "Xác định các yếu tố của conic" },
+    { "Key": "0.7.4.2", "Value": "Viết phương trình chính tắc của conic" },
+    { "Key": "0.7.4.3", "Value": "Tìm điểm trên conic" },
+    { "Key": "0.7.4.4", "Value": "Bài toán thực tế" }
+  ],
+  "0.8": [
+    { "Key": "0.8.1", "Value": "Quy tắc đếm" },
+    { "Key": "0.8.2", "Value": "Hoán vị. Chỉnh hợp. Tổ hợp" },
+    { "Key": "0.8.3", "Value": "Nhị thức Newton" }
+  ],
+  "0.8.1": [
+    { "Key": "0.8.1.1", "Value": "Bài toán sử dụng quy tắc cộng (hoặc nhân)" },
+    { "Key": "0.8.1.2", "Value": "Bài toán sử dụng sơ đồ cây" }
+  ],
+  "0.8.2": [
+    { "Key": "0.8.2.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "0.8.2.2", "Value": "Bài toán chỉ sử dụng P,C hoặc A" },
+    { "Key": "0.8.2.3", "Value": "Bài toán kết hợp P,C,A" },
+    { "Key": "0.8.2.4", "Value": "Bài toán liên quan đến hình học" },
+    { "Key": "0.8.2.5", "Value": "Hoán vị bàn tròn" },
+    { "Key": "0.8.2.6", "Value": "Phương trình,bất phương trình,hệ thức chứa P,C,A" }
+  ],
+  "0.8.3": [
+    { "Key": "0.8.3.1", "Value": "Khai triển nhị thức Newton" },
+    { "Key": "0.8.3.2", "Value": "Tìm hệ số, số hạng trong khai triển" },
+    { "Key": "0.8.3.3", "Value": "Chứng minh, tính giá trị của biểu thức đại số tổ hợp" }
+  ],
+  "0.9": [
+    { "Key": "0.9.1", "Value": "Biến cố và định nghĩa cổ điển của xác suất" }
+  ],
+  "0.9.1": [
+    { "Key": "0.9.1.1", "Value": "Mô tả không gian mẫu, biến cố" },
+    { "Key": "0.9.1.2", "Value": "Tính xác suất bằng định nghĩa" },
+    { "Key": "0.9.1.3", "Value": "Xác suất với dạng bài tạo số" },
+    { "Key": "0.9.1.4", "Value": "Xác suất với dạng bài chia nhóm" }
+  ],
+  "1": [
+    { "Key": "1.1", "Value": "HÀM SỐ L.GIÁC VÀ PT L.GIÁC" },
+    { "Key": "1.2", "Value": "DÃY SỐ. CẤP SỐ" },
+    { "Key": "1.3", "Value": "CÁC SỐ ĐẶC TRƯNG CỦA MẪU SỐ LIỆU GHÉP NHÓM" },
+    { "Key": "1.4", "Value": "QUAN HỆ SONG SONG TRONG KHÔNG GIAN" },
+    { "Key": "1.5", "Value": "GIỚI HẠN. HÀM SỐ LIÊN TỤC" },
+    { "Key": "1.6", "Value": "HÀM SỐ MŨ VÀ HÀM SỐ LÔGARIT" },
+    { "Key": "1.7", "Value": "QUAN HỆ VUÔNG GÓC TRONG KHÔNG GIAN" },
+    { "Key": "1.8", "Value": "CÁC QUY TẮC TÍNH XÁC SUẤT" },
+    { "Key": "1.9", "Value": "ĐẠO HÀM" }
+  ],
+  "1.1": [
+    { "Key": "1.1.1", "Value": "Giá trị lượng giác của góc lượng giác" },
+    { "Key": "1.1.2", "Value": "Công thức lựong giác" },
+    { "Key": "1.1.3", "Value": "Hàm số lượng giác" },
+    { "Key": "1.1.4", "Value": "Phương trình lượng giác cơ bản" }
+  ],
+  "1.1.1": [
+    { "Key": "1.1.1.1", "Value": "Độ và radian. Độ dài cung tròn" },
+    { "Key": "1.1.1.2", "Value": "Biểu diễn cung lên đg tròn l.giác" },
+    { "Key": "1.1.1.3", "Value": "Tính GTLG của một cung" },
+    { "Key": "1.1.1.4", "Value": "GTLG các cung liên quan đặc biệt" },
+    { "Key": "1.1.1.5", "Value": "Rút gọn biểu thức. CM đẳng thức" },
+    { "Key": "1.1.1.6", "Value": "Các bài toán thực tế" }
+  ],
+  "1.1.2": [
+    { "Key": "1.1.2.1", "Value": "Áp dụng công thức cộng,nhân đôi" },
+    { "Key": "1.1.2.2", "Value": "Áp dụng công thức biến đổi" },
+    { "Key": "1.1.2.3", "Value": "Kết hợp các công thức lượng giác" },
+    { "Key": "1.1.2.4", "Value": "Các bài toán thực tế" }
+  ],
+  "1.1.3": [
+    { "Key": "1.1.3.1", "Value": "Tìm tập xác định" },
+    { "Key": "1.1.3.2", "Value": "Xét tính đơn điệu" },
+    { "Key": "1.1.3.3", "Value": "Bảng biến thiên và đồ thị" },
+    { "Key": "1.1.3.4", "Value": "Xét tính chẵn, lẻ, tuần hoàn" },
+    { "Key": "1.1.3.5", "Value": "Tìm tập giá trị và min-max" }
+  ],
+  "1.1.4": [
+    { "Key": "1.1.4.1", "Value": "Phương trình lượng giác cơ bản" },
+    { "Key": "1.1.4.2", "Value": "Phương trình theo một HSLG" },
+    { "Key": "1.1.4.3", "Value": "Phương trình a.sinx+b.cosx=c" },
+    { "Key": "1.1.4.4", "Value": "Phương trình lượng giác khác" },
+    { "Key": "1.1.4.5", "Value": "Bài toán thực tế" }
+  ],
+  "1.2": [
+    { "Key": "1.2.1", "Value": "Dãy số" },
+    { "Key": "1.2.2", "Value": "Cấp số cộng" },
+    { "Key": "1.2.3", "Value": "Cấp số nhân" }
+  ],
+  "1.2.1": [
+    { "Key": "1.2.1.1", "Value": "Tìm số hạng trong dãy số" },
+    { "Key": "1.2.1.2", "Value": "Dãy số tăng, dãy số giảm" },
+    { "Key": "1.2.1.3", "Value": "Dãy số bị chặn" }
+  ],
+  "1.2.2": [
+    { "Key": "1.2.2.1", "Value": "Nhận biết cấp số cộng" },
+    { "Key": "1.2.2.2", "Value": "Tìm phần tử trong cấp số cộng" },
+    { "Key": "1.2.2.3", "Value": "Tìm điều kiện để dãy số là CSC" },
+    { "Key": "1.2.2.4", "Value": "Tính tổng các phần tử của CSC" },
+    { "Key": "1.2.2.5", "Value": "Các bài toán thực tế" }
+  ],
+  "1.2.3": [
+    { "Key": "1.2.3.1", "Value": "Nhận biết cấp số nhân" },
+    { "Key": "1.2.3.2", "Value": "Tìm phần tử trong cấp số nhân" },
+    { "Key": "1.2.3.3", "Value": "Tìm điều kiện để dãy số là CSN" },
+    { "Key": "1.2.3.4", "Value": "Tính tổng các phần tử của CSN" },
+    { "Key": "1.2.3.5", "Value": "Kết hợp CSC và CSN" },
+    { "Key": "1.2.3.6", "Value": "Các bài toán thực tế" }
+  ],
+  "1.3": [
+    { "Key": "1.3.1", "Value": "Các số đặc trưng đo xu thế trung tâm" }
+  ],
+  "1.3.1": [
+    { "Key": "1.3.1.1", "Value": "Trung bình. Trung vị. Mốt. Số trung vị" }
+  ],
+  "1.4": [
+    { "Key": "1.4.1", "Value": "ĐT và MP trong không gian" },
+    { "Key": "1.4.2", "Value": "Hai ĐT song song" },
+    { "Key": "1.4.3", "Value": "ĐT và mặt phẳng song song" },
+    { "Key": "1.4.4", "Value": "Hai mặt phẳng song song" },
+    { "Key": "1.4.5", "Value": "Phép chiếu song song" }
+  ],
+  "1.4.1": [
+    { "Key": "1.4.1.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "1.4.1.2", "Value": "Tìm giao tuyến hai mặt phẳng" },
+    { "Key": "1.4.1.3", "Value": "Tìm giao điểm của đường thẳng và mặt phẳng" },
+    { "Key": "1.4.1.4", "Value": "Ba điểm thẳng hàng-Đường thẳng đồng quy" }
+  ],
+  "1.4.2": [
+    { "Key": "1.4.2.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "1.4.2.2", "Value": "Chứng minh hai đường thẳng song song" },
+    { "Key": "1.4.2.3", "Value": "Giao điểm của đường thẳng và mặt phẳng" },
+    { "Key": "1.4.2.4", "Value": "Tìm giao tuyến bằng cách kẻ song song" },
+    { "Key": "1.4.2.5", "Value": "Ba điểm thẳng hàng; đường thẳng đồng quy" }
+  ],
+  "1.4.3": [
+    { "Key": "1.4.3.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "1.4.3.2", "Value": "CM đường thẳng song song mặt phẳng" },
+    { "Key": "1.4.3.3", "Value": "Tìm giao tuyến của hai mặt phẳng" },
+    { "Key": "1.4.3.4", "Value": "Bài toán tìm giao điểm" }
+  ],
+  "1.4.4": [
+    { "Key": "1.4.4.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "1.4.4.2", "Value": "CM hai mặt phẳng song song" },
+    { "Key": "1.4.4.3", "Value": "Tìm giao tuyến của hai mặt phẳng" },
+    { "Key": "1.4.4.4", "Value": "Bài toán tìm giao điểm" },
+    { "Key": "1.4.4.5", "Value": "Các bài toán tổng hợp" }
+  ],
+  "1.4.5": [
+    { "Key": "1.4.5.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "1.4.5.2", "Value": "Vẽ hình biểu diễn" }
+  ],
+  "1.5": [
+    { "Key": "1.5.1", "Value": "Giới hạn của dãy số" },
+    { "Key": "1.5.2", "Value": "Giới hạn của hàm số" },
+    { "Key": "1.5.3", "Value": "Hàm số liên tục" }
+  ],
+  "1.5.1": [
+    { "Key": "1.5.1.1", "Value": "Dãy phân thức, dãy chứa mũ n" },
+    { "Key": "1.5.1.2", "Value": "Dùng lượng liên hợp" },
+    { "Key": "1.5.1.3", "Value": "Cấp số nhân lùi vô hạn" },
+    { "Key": "1.5.1.4", "Value": "Các bài toán thực tế" }
+  ],
+  "1.5.2": [
+    { "Key": "1.5.2.1", "Value": "Thay số trực tiếp" },
+    { "Key": "1.5.2.2", "Value": "Dạng 0/0, 0 nhân vô cùng" },
+    { "Key": "1.5.2.3", "Value": "Dạng vô cùng / vô cùng" },
+    { "Key": "1.5.2.4", "Value": "Giới hạn một bên" },
+    { "Key": "1.5.2.5", "Value": "Các bài toán thực tế" }
+  ],
+  "1.5.3": [
+    { "Key": "1.5.3.1", "Value": "Xét tính liên tục bằng ĐN hoặc đồ thị" },
+    { "Key": "1.5.3.2", "Value": "Hàm số liên tục tại một điểm" },
+    { "Key": "1.5.3.3", "Value": "Hàm số liên tục trên khoảng, đoạn" },
+    { "Key": "1.5.3.4", "Value": "Các bài toán thực tế" }
+  ],
+  "1.6": [
+    { "Key": "1.6.1", "Value": "Lũy thừa với số mũ thực" },
+    { "Key": "1.6.2", "Value": "Lôgarit" },
+    { "Key": "1.6.3", "Value": "Hàm số mũ và hàm số lôgarit" },
+    { "Key": "1.6.4", "Value": "PT,BPT mũ và lôgarit" }
+  ],
+  "1.6.1": [
+    { "Key": "1.6.1.1", "Value": "Tính,rút gọn biểu thức chứa lũy thừa" },
+    { "Key": "1.6.1.2", "Value": "So sánh các lũy thừa" },
+    { "Key": "1.6.1.3", "Value": "Điều kiện của hàm lũy thừa" }
+  ],
+  "1.6.2": [
+    { "Key": "1.6.2.1", "Value": "Tính,rút gọn biểu thức chứa lôgarit" },
+    { "Key": "1.6.2.2", "Value": "Biểu diễn biểu thức chứa lôgarit" },
+    { "Key": "1.6.2.3", "Value": "So sánh các biểu thức lô-ga-rít" }
+  ],
+  "1.6.3": [
+    { "Key": "1.6.3.1", "Value": "TXĐ của hàm mũ, hàm lôgarit" },
+    { "Key": "1.6.3.2", "Value": "Đạo hàm hàm mũ, hàm lô-ga-rít" },
+    { "Key": "1.6.3.3", "Value": "Sự biến thiên, đồ thị của hàm mũ, lôgarit" },
+    { "Key": "1.6.3.4", "Value": "Bài toán thực tế" }
+  ],
+  "1.6.4": [
+    { "Key": "1.6.4.1", "Value": "Phương trình cơ bản" },
+    { "Key": "1.6.4.2", "Value": "Phương pháp đưa về cùng cơ số" },
+    { "Key": "1.6.4.3", "Value": "Bài toán thực tế" }
+  ],
+  "1.7": [
+    { "Key": "1.7.1", "Value": "Hai đường thẳng vuông góc" },
+    { "Key": "1.7.2", "Value": "ĐT vuông góc với mặt phẳng" },
+    { "Key": "1.7.3", "Value": "Phép chiếu. Góc giữa ĐT và MP" },
+    { "Key": "1.7.4", "Value": "Hai mặt phẳng vuông góc" },
+    { "Key": "1.7.5", "Value": "Khoảng cách" },
+    { "Key": "1.7.6", "Value": "Thể tích" }
+  ],
+  "1.7.1": [
+    { "Key": "1.7.1.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "1.7.1.2", "Value": "Tìm góc giữa hai đường thẳng bằng định nghĩa" }
+  ],
+  "1.7.2": [
+    { "Key": "1.7.2.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "1.7.2.2", "Value": "CM đường thẳng vuông góc với mặt phẳng" }
+  ],
+  "1.7.3": [
+    { "Key": "1.7.3.1", "Value": "Tính góc giữa ĐT và MP" },
+    { "Key": "1.7.3.2", "Value": "Dựng mặt phẳng vuông góc với đường thẳng" },
+    { "Key": "1.7.3.3", "Value": "Tính góc nhị diện" }
+  ],
+  "1.7.4": [
+    { "Key": "1.7.4.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "1.7.4.2", "Value": "CM hai mặt phẳng vuông góc" },
+    { "Key": "1.7.4.3", "Value": "Tính góc nhị diện" },
+    { "Key": "1.7.4.4", "Value": "Dựng mp vuông góc với mp cho trước" }
+  ],
+  "1.7.5": [
+    { "Key": "1.7.5.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "1.7.5.2", "Value": "Khoảng cách từ điểm đến mặt phẳng" },
+    { "Key": "1.7.5.3", "Value": "Khoảng cách từ đường thẳng đến mp" },
+    { "Key": "1.7.5.4", "Value": "Khoảng cách giữa hai đường thẳng chéo nhau" }
+  ],
+  "1.7.6": [
+    { "Key": "1.7.6.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "1.7.6.2", "Value": "Thể tích khối chóp, chóp cụt" },
+    { "Key": "1.7.6.3", "Value": "Thể tích khối lăng trụ và khối hộp" },
+    { "Key": "1.7.6.4", "Value": "Bài toán thực tế" }
+  ],
+  "1.8": [
+    { "Key": "1.8.1", "Value": "Biến cố hợp, biến cố giao" },
+    { "Key": "1.8.2", "Value": "Các quy tắc tính xác suất" }
+  ],
+  "1.8.1": [
+    { "Key": "1.8.1.1", "Value": "Mô tả không gian mẫu" },
+    { "Key": "1.8.1.2", "Value": "Xác định biến cố hợp, biến cố giao, biến cố độc lập" }
+  ],
+  "1.8.2": [
+    { "Key": "1.8.2.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "1.8.2.2", "Value": "Tính xác suất bằng công thức cộng" },
+    { "Key": "1.8.2.3", "Value": "Tính xác suất bằng công thức nhân" },
+    { "Key": "1.8.2.4", "Value": "Kết hợp hai quy tắc xác suất" }
+  ],
+  "1.9": [
+    { "Key": "1.9.1", "Value": "Định nghĩa và ý nghĩa của đạo hàm" },
+    { "Key": "1.9.2", "Value": "Các quy tắc tính đạo hàm" },
+    { "Key": "1.9.3", "Value": "Đạo hàm cấp hai" }
+  ],
+  "1.9.1": [
+    { "Key": "1.9.1.1", "Value": "Tính đạo hàm bằng định nghĩa" },
+    { "Key": "1.9.1.2", "Value": "Ý nghĩa hình học của đạo hàm" }
+  ],
+  "1.9.2": [
+    { "Key": "1.9.2.1", "Value": "Tính đạo hàm và bài toán liên quan" },
+    { "Key": "1.9.2.2", "Value": "Tiếp tuyến tại 1 điểm" },
+    { "Key": "1.9.2.3", "Value": "Tiếp tuyến biết hệ số góc" },
+    { "Key": "1.9.2.4", "Value": "Tiếp tuyến đi qua một điểm" },
+    { "Key": "1.9.2.5", "Value": "Bài toán quãng đường, vận tốc, gia tốc" }
+  ],
+  "1.9.3": [
+    { "Key": "1.9.3.1", "Value": "Tính đạo hàm các cấp" },
+    { "Key": "1.9.3.2", "Value": "Mối liên hệ giữa hàm số và đạo hàm các cấp" },
+    { "Key": "1.9.3.3", "Value": "Ứng dụng vào tính tổng khai triển nhị thức" }
+  ],
+  "2": [
+    { "Key": "2.1", "Value": "ỨNG DỤNG ĐẠO HÀM ĐỂ KHẢO SÁT HÀM SỐ" },
+    { "Key": "2.2", "Value": "VECTƠ VÀ HỆ TRỤC TỌA ĐỘ TRONG K.GIAN" },
+    { "Key": "2.3", "Value": "CÁC SỐ ĐẶC TRƯNG CỦA MẪU GHÉP NHÓM" },
+    { "Key": "2.4", "Value": "NGUYÊN HÀM" },
+    { "Key": "2.5", "Value": "PHƯƠNG PHÁP TỌA ĐỘ TRONG KHÔNG GIAN" },
+    { "Key": "2.6", "Value": "XÁC SUẤT CÓ ĐIỀU KIỆN" }
+  ],
+  "2.1": [
+    { "Key": "2.1.1", "Value": "Tính đơn điệu,cực trị của hàm số" },
+    { "Key": "2.1.2", "Value": "GTLN, GTNN của hàm số" },
+    { "Key": "2.1.3", "Value": "Đường tiệm cận của đồ thị" },
+    { "Key": "2.1.4", "Value": "Khảo sát hàm số" },
+    { "Key": "2.1.5", "Value": "Ứng dụng đạo hàm vào bài toán thực tế" }
+  ],
+  "2.1.1": [
+    { "Key": "2.1.1.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "2.1.1.2", "Value": "Xét tính đơn điệu, tìm cực trị của hàm số" },
+    { "Key": "2.1.1.3", "Value": "Xét tính đơn điệu, tìm cực trị dựa vào BBT, đồ thị" },
+    { "Key": "2.1.1.4", "Value": "Tính đơn điệu, cực trị của hàm vô tỉ, hàm siêu việt" },
+    { "Key": "2.1.1.5", "Value": "Xét tính đơn điệu, cực trị của 1 hàm chứa tham số" }
+  ],
+  "2.1.2": [
+    { "Key": "2.1.2.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "2.1.2.2", "Value": "Tìm GTLN-GTNN dựa vào BBT, đồ thị" },
+    { "Key": "2.1.2.3", "Value": "GTLN, GTNN trên đoạn [a,b]" },
+    { "Key": "2.1.2.4", "Value": "GTLN, GTNN trên khoảng (a,b)" },
+    { "Key": "2.1.2.5", "Value": "GTLN-GTNN của hàm vô tỉ, hàm siêu việt" }
+  ],
+  "2.1.3": [
+    { "Key": "2.1.3.1", "Value": "Tìm đường tiệm cận khi biết BBT, đồ thị" },
+    { "Key": "2.1.3.2", "Value": "Xác định đường tiệm cận của hàm số" }
+  ],
+  "2.1.4": [
+    { "Key": "2.1.4.1", "Value": "Nhận dạng đồ thị" },
+    { "Key": "2.1.4.2", "Value": "Phương trình tiếp tuyến" },
+    { "Key": "2.1.4.3", "Value": "Điểm đặc biệt của đồ thị hàm số" },
+    { "Key": "2.1.4.4", "Value": "Tìm số giao điểm biết đồ thị hoặc BBT" },
+    { "Key": "2.1.4.5", "Value": "Tìm giao điểm của hai đồ thị" },
+    { "Key": "2.1.4.6", "Value": "Biện luận tính chất của giao điểm" }
+  ],
+  "2.1.5": [
+    { "Key": "2.1.5.1", "Value": "Tìm GTLN-GTNN của một đại lượng" },
+    { "Key": "2.1.5.2", "Value": "Ứng dụng KSHS vào bài toán Vật lý, Hóa học..." },
+    { "Key": "2.1.5.3", "Value": "Ứng dụng của khái niệm tiệm cận" }
+  ],
+  "2.2": [
+    { "Key": "2.2.1", "Value": "Vectơ trong không gian" },
+    { "Key": "2.2.2", "Value": "Hệ trục tọa độ trong không gian" },
+    { "Key": "2.2.3", "Value": "Biểu thức tọa độ các phép toán vectơ" }
+  ],
+  "2.2.1": [
+    { "Key": "2.2.1.1", "Value": "Chứng minh đẳng thức véctơ" },
+    { "Key": "2.2.1.2", "Value": "Phân tích véctơ" },
+    { "Key": "2.2.1.3", "Value": "Góc giữa hai véctơ" },
+    { "Key": "2.2.1.4", "Value": "Tích vô hướng và ứng dụng" },
+    { "Key": "2.2.1.5", "Value": "Bài toán thực tế" }
+  ],
+  "2.2.2": [
+    { "Key": "2.2.2.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "2.2.2.2", "Value": "Tìm tọa độ véctơ" },
+    { "Key": "2.2.2.3", "Value": "Tính tích vô hướng, góc giữa hai vectơ" }
+  ],
+  "2.2.3": [
+    { "Key": "2.2.3.1", "Value": "Tìm tọa độ điểm" },
+    { "Key": "2.2.3.2", "Value": "Tính độ dài vectơ, diện tích tam giác..." },
+    { "Key": "2.2.3.3", "Value": "Tích có hướng và ứng dụng" },
+    { "Key": "2.2.3.4", "Value": "Các bài toán cực trị" }
+  ],
+  "2.3": [
+    { "Key": "2.3.1", "Value": "Khoảng biến thiên, tứ phân vị" },
+    { "Key": "2.3.2", "Value": "Phương sai và độ lệch chuẩn" }
+  ],
+  "2.3.1": [
+    { "Key": "2.3.1.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "2.3.1.2", "Value": "Tính khoảng biến thiên, tứ phân vị" }
+  ],
+  "2.3.2": [
+    { "Key": "2.3.2.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "2.3.2.2", "Value": "Tính phương sai,độ lệch chuẩn" }
+  ],
+  "2.4": [
+    { "Key": "2.4.1", "Value": "Nguyên hàm" },
+    { "Key": "2.4.2", "Value": "Tích phân" },
+    { "Key": "2.4.3", "Value": "Ứng dụng hình học của tích phân" }
+  ],
+  "2.4.1": [
+    { "Key": "2.4.1.1", "Value": "Định nghĩa, tính chất của nguyên hàm" },
+    { "Key": "2.4.1.2", "Value": "Tìm nguyên hàm 1 hàm sơ cấp" },
+    { "Key": "2.4.1.3", "Value": "Bài toán thực tế" }
+  ],
+  "2.4.2": [
+    { "Key": "2.4.2.1", "Value": "Định nghĩa, tính chất của tích phân" },
+    { "Key": "2.4.2.2", "Value": "Tính tích phân 1 hàm sơ cấp" },
+    { "Key": "2.4.2.3", "Value": "Tích phân hàm ẩn dạng g'(x)=f(x)" }
+  ],
+  "2.4.3": [
+    { "Key": "2.4.3.1", "Value": "Tính diện tích hình phẳng" },
+    { "Key": "2.4.3.2", "Value": "Thể tích hình tròn xoay" },
+    { "Key": "2.4.3.3", "Value": "Thể tích tính theo mặt cắt S(x)" },
+    { "Key": "2.4.3.4", "Value": "Bài toán thực tế" }
+  ],
+  "2.5": [
+    { "Key": "2.5.1", "Value": "Phương trình mặt phẳng" },
+    { "Key": "2.5.2", "Value": "Phương trình đường thẳng" },
+    { "Key": "2.5.3", "Value": "Công thức tính góc trong không gian" },
+    { "Key": "2.5.4", "Value": "Ứng dụng của phương pháp tọa độ" },
+    { "Key": "2.5.5", "Value": "Phương trình mặt cầu" }
+  ],
+  "2.5.1": [
+    { "Key": "2.5.1.1", "Value": "Xác định vectơ pháp tuyến" },
+    { "Key": "2.5.1.2", "Value": "Các trường hợp riêng của mặt phẳng" },
+    { "Key": "2.5.1.3", "Value": "Viết phương trình mặt phẳng" },
+    { "Key": "2.5.1.4", "Value": "Phương trình đoạn chắn và ứng dụng" },
+    { "Key": "2.5.1.5", "Value": "Tìm điểm liên quan đến mặt phẳng" },
+    { "Key": "2.5.1.6", "Value": "Khoảng cách 1 điểm đến MP" },
+    { "Key": "2.5.1.7", "Value": "Vị trí tương đối giữa hai mặt phẳng" },
+    { "Key": "2.5.1.8", "Value": "Các bài toán cực trị" }
+  ],
+  "2.5.2": [
+    { "Key": "2.5.2.1", "Value": "Xác định vectơ chỉ phương" },
+    { "Key": "2.5.2.2", "Value": "Viết phương trình đường thẳng" },
+    { "Key": "2.5.2.3", "Value": "Tìm điểm thuộc đường thẳng" },
+    { "Key": "2.5.2.4", "Value": "Vị trí tương đối giữa hai đt, giữa đt và mp" },
+    { "Key": "2.5.2.5", "Value": "Các bài toán cực trị" }
+  ],
+  "2.5.3": [
+    { "Key": "2.5.3.1", "Value": "Tính góc trong không gian" },
+    { "Key": "2.5.3.2", "Value": "Bài toán thực tế" }
+  ],
+  "2.5.4": [
+    { "Key": "2.5.4.1", "Value": "Bài toán hình học không gian" },
+    { "Key": "2.5.4.2", "Value": "Bài toán đại số" }
+  ],
+  "2.5.5": [
+    { "Key": "2.5.5.1", "Value": "Tìm tâm, bán kính, điều kiện của mặt cầu" },
+    { "Key": "2.5.5.2", "Value": "Viết phương trình mặt cầu" },
+    { "Key": "2.5.5.3", "Value": "Tiếp tuyến, tiếp diện" },
+    { "Key": "2.5.5.4", "Value": "Vị trí tương đối giữa mặt cầu với ĐT,MP" },
+    { "Key": "2.5.5.5", "Value": "Vị trí tương đối giữa 2 mặt cầu" },
+    { "Key": "2.5.5.6", "Value": "Toán tổng hợp ĐT,MP,mặt cầu" },
+    { "Key": "2.5.5.7", "Value": "Bài toán thực tế" }
+  ],
+  "2.6": [
+    { "Key": "2.6.1", "Value": "Xác suất có điều kiện" },
+    { "Key": "2.6.2", "Value": "Công thức xác suất toàn phần, công thức Bayes" }
+  ],
+  "2.6.1": [
+    { "Key": "2.6.1.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "2.6.1.2", "Value": "Tính xác suất có điều kiện" }
+  ],
+  "2.6.2": [
+    { "Key": "2.6.2.1", "Value": "Câu hỏi lý thuyết" },
+    { "Key": "2.6.2.2", "Value": "Tính xác suất toàn phần" },
+    { "Key": "2.6.2.3", "Value": "Tính xác suất bằng công thức Bayes" },
+    { "Key": "2.6.2.4", "Value": "Xác suất có điều kiện chứa tham số" }
+  ]
+}
